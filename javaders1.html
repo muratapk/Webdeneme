@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="yas">
+    <button onclick="isaret()" id="sonuc">Sonuç</button>
+    <label id="goster"></label>
+</body>
+<script>
+ function isaret()
+ {
+    let yas=document.getElementById('yas');
+    console.log(yas);
+    let deger=yas.value;//yukarıdaki yaş bilgisi aldım
+    let tanim=document.getElementById("goster");//label bilgisini al
+    if(deger>=18)
+    {
+       //doğru ise
+       tanim.innerHTML="Ehliyet Alabilir";
+    }
+    else
+    {
+      //yanlış ise 
+      window.location.href="http://google.com.tr";
+    }
+        console.log(deger);
+    alert('Bitti');
+ }
+   
+
+</script>
+</html>

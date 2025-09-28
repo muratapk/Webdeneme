@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label>Bir Sayı Girin</label>
+    <input type="number" name="" id="sayi">
+    <br>
+    <label>İkinci Sayı Girin</label>
+    <input type="number" name="" id="sayi2">
+    <br>
+    <button onclick="toplam()">İşlem Yap</button>
+    <label id="sonuc"></label>
+</body>
+<script>
+   function toplam() {
+    let sayi1 = document.getElementById("sayi");
+    let sayi2 = document.getElementById("sayi2");
+
+    let s1 = Number(sayi1.value);
+    let s2 = Number(sayi2.value);
+
+    if (sayi1.value === "" || s1 === 0) {
+        alert("Birinci Sayı Boş Bıraktınız");
+        sayi1.focus();
+        sayi1.style.backgroundColor = 'yellow';
+        
+    } else if (sayi2.value === "" || s2 === 0) {
+        alert("İkinci Sayı Boş Bıraktınız");
+        sayi2.focus();
+        sayi2.style.backgroundColor = 'yellow';
+    } else {
+        let topla = s1 + s2;
+        let sonuc = document.getElementById("sonuc");
+        sonuc.innerHTML = "<h1><u>" + topla + "</u></h1>";
+        sayi1.style.backgroundColor='white';
+        sayi2.style.backgroundColor='white';
+        sayi1.value="";
+        sayi2.value="";
+    }
+}
+
+</script>
+</html>
